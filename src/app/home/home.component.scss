@@ -44,7 +44,7 @@ h2 { max-width: 22ch; margin: 0; font-size: clamp(2rem, 3.8vw, 3.7rem); line-hei
 .preview-caption { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 18px 0; }
 .preview-caption h3 { margin: 0; font-size: 1.1rem; line-height: 1.45; }
 .preview-caption span { color: #173b3d; }
-.process-section { padding-top: 0; }
+.process-section.section-space { padding-top: 0; }
 .process-steps { display: grid; gap: 16px; margin: 0; padding: 0; list-style: none; counter-reset: none; }
 .process-steps li { min-width: 0; padding: 24px; border-radius: 8px; background: #d6dddd; }
 .process-number { display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; color: #191715; background: #f1a934; font-weight: 800; }
@@ -134,6 +134,8 @@ h2 { max-width: 22ch; margin: 0; font-size: clamp(2rem, 3.8vw, 3.7rem); line-hei
   .hero-media > img.mirrored { transform: translateX(var(--hero-mobile-shift, 0)) scaleX(-1) scale(var(--hero-mobile-zoom, 1)) translateZ(0); }
   .hero-copy { order: 1; flex: 0 0 auto; width: 100%; padding: 20px 20px 56px; background: #173b3d; }
   .hero::after { position: absolute; right: 0; bottom: -1px; left: 0; z-index: 3; height: 33px; content: ''; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 32' preserveAspectRatio='none'%3E%3Cpath fill='%23b1bcbd' d='M0 0Q50 56 100 0V32H0Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat; pointer-events: none; }
+  /* A solid strip under the curve, so no anti-aliased edge of the SVG shows as a line at fractional zoom levels. */
+  .hero::after { background: linear-gradient(#b1bcbd, #b1bcbd) bottom / 100% 4px no-repeat, url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 32' preserveAspectRatio='none'%3E%3Cpath fill='%23b1bcbd' d='M0 0Q50 56 100 0V32H0Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat; }
   .services-section { padding-top: 32px; }
   .hero-location { margin: 0 0 16px; font-size: .9rem; }
   .hero-copy h1 { max-width: 18ch; font-size: clamp(2.1rem,8.4vw,2.65rem); line-height: 1.08; }
