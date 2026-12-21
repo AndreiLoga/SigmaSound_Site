@@ -8,7 +8,6 @@ export const english: Record<string, string> = {
   "Informații legale": "Legal information",
 
   'Galerie': 'Gallery',
-  'Galerie | Sigma Sound': 'Gallery | Sigma Sound',
   "Probe de sunet": "Soundchecks",
   "Închiriem și montăm scene pentru concerte, festivaluri și evenimente publice, în interior și în aer liber. Configurăm scena și structurile de susținere în funcție de spațiu și de cerințele producției.": "We supply and install stages for concerts, festivals and public events, indoors and outdoors. We configure the stage and support structures to suit the venue and production requirements.",
   "Asigurăm sonorizarea pentru public și monitorizarea pentru artiști, cu sisteme audio adaptate locației și numărului de participanți. Ne ocupăm de instalare, probe de sunet și mixaj pe durata evenimentului.": "We provide sound reinforcement for the audience and stage monitoring for performers, with audio systems suited to the venue and audience size. We handle installation, soundchecks and live mixing throughout the event.",
@@ -133,8 +132,12 @@ export const english: Record<string, string> = {
   'Imaginea următoare': 'Next image',
   'Scenă Sigma Sound cu lumini și public': 'Sigma Sound stage with lighting and audience',
   'Telefon': 'Phone',
-  'Sigma Sound | Scenă, sunet și lumini': 'Sigma Sound | Stage, sound and lighting',
   'Portofoliu | Sigma Sound': 'Portfolio | Sigma Sound',
-  'Sigma Sound: scenă, sunet și lumini pentru concerte, festivaluri și evenimente corporate, indoor și outdoor, în Satu Mare.': 'Sigma Sound: stage, sound and lighting for concerts, festivals and corporate events, indoors and outdoors, in Satu Mare.',
-  'Fotografii de la evenimente din portofoliul Sigma Sound: scenă, sunet și lumini pentru producții live.': 'Event photographs from the Sigma Sound portfolio: stage, sound and lighting for live productions.'
+  'Închiriere scenă, sonorizare și lumini în Satu Mare | Sigma Sound': 'Stage, Sound and Lighting Hire in Satu Mare | Sigma Sound',
+  'Scenă, sonorizare și lumini pentru concerte, festivaluri și evenimente corporate, indoor și outdoor, în Satu Mare și în județ. Montaj, probe și operare live.': 'Stage, sound and lighting for concerts, festivals and corporate events, indoors and outdoors, in Satu Mare and the surrounding county. Setup, soundchecks and live operation.',
+  'Galerie evenimente: concerte și festivaluri | Sigma Sound': 'Event Gallery: Concerts and Festivals | Sigma Sound',
+  'Fotografii de la concerte, festivaluri și zile ale orașului la care Sigma Sound a asigurat scena, sunetul și luminile, în Satu Mare și în județ.': 'Photos from concerts, festivals and town days where Sigma Sound provided the stage, sound and lighting, in Satu Mare and the surrounding county.',
+  'Sigma Sound, închiriere scenă, sonorizare și lumini în Satu Mare': 'Sigma Sound, stage, sound and lighting hire in Satu Mare',
+  'Scenă outdoor acoperită, cu trusuri de lumini și monitoare, montată la Ziua Orașului Satu Mare 2026': 'Covered outdoor stage with lighting truss and stage monitors, set up for Satu Mare Town Day 2026',
+  'Lumini beam și wash pe scenă, în timpul unui concert la Ziua Orașului Satu Mare 2026': 'Beam and wash lights on stage during a concert at Satu Mare Town Day 2026'
 };

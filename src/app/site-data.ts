@@ -77,7 +77,7 @@ export const services: ServiceLine[] = [
       "transport tehnic"
     ],
     "image": "assets/poze galerie/optimized/v3/83f87b0328807adc26b9d93e.jpg",
-    "imageAlt": "Ziua Orașului Satu Mare 2026",
+    "imageAlt": "Scenă outdoor acoperită, cu trusuri de lumini și monitoare, montată la Ziua Orașului Satu Mare 2026",
     "width": 1600,
     "height": 1200,
     "imageSrcset": "assets/poze%20galerie/optimized/v3/83f87b0328807adc26b9d93e-thumb.jpg 520w, assets/poze%20galerie/optimized/v3/83f87b0328807adc26b9d93e.jpg 1600w",
@@ -122,7 +122,7 @@ export const services: ServiceLine[] = [
       "Showtec Stage Blinder"
     ],
     "image": "assets/poze galerie/optimized/v3/dae29f3a74fb5d1b2271d17e.jpg",
-    "imageAlt": "Ziua Orașului Satu Mare 2026",
+    "imageAlt": "Lumini beam și wash pe scenă, în timpul unui concert la Ziua Orașului Satu Mare 2026",
     "width": 1600,
     "height": 1066,
     "imageSrcset": "assets/poze%20galerie/optimized/v3/dae29f3a74fb5d1b2271d17e-thumb.jpg 520w, assets/poze%20galerie/optimized/v3/dae29f3a74fb5d1b2271d17e.jpg 1600w",
