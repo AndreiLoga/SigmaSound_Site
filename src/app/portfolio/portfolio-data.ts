@@ -130,6 +130,45 @@ export const portfolioEvents: PortfolioEvent[] = [
     ]
   },
   {
+    "id": "concert-de-craciun-timeless-christmas-journey-2026",
+    "title": "Concert de Crăciun – Timeless Christmas Journey",
+    "year": 2026,
+    "photos": [
+      {
+        "image": "assets/poze galerie/optimized/v3/0c5952ccaa2c761eeee33941.jpg",
+        "imageWidth": 1200,
+        "imageHeight": 1600,
+        "thumbnail": "assets/poze galerie/optimized/v3/0c5952ccaa2c761eeee33941-thumb.jpg",
+        "width": 390,
+        "height": 520
+      },
+      {
+        "image": "assets/poze galerie/optimized/v3/1c03c66b0fc75ea4fa0c3214.jpg",
+        "imageWidth": 1200,
+        "imageHeight": 1600,
+        "thumbnail": "assets/poze galerie/optimized/v3/1c03c66b0fc75ea4fa0c3214-thumb.jpg",
+        "width": 390,
+        "height": 520
+      },
+      {
+        "image": "assets/poze galerie/optimized/v3/825aa7cb26f599f82045d9ba.jpg",
+        "imageWidth": 1200,
+        "imageHeight": 1600,
+        "thumbnail": "assets/poze galerie/optimized/v3/825aa7cb26f599f82045d9ba-thumb.jpg",
+        "width": 390,
+        "height": 520
+      },
+      {
+        "image": "assets/poze galerie/optimized/v3/1b0ccc52640199ed7a4d43d1.jpg",
+        "imageWidth": 1200,
+        "imageHeight": 1600,
+        "thumbnail": "assets/poze galerie/optimized/v3/1b0ccc52640199ed7a4d43d1-thumb.jpg",
+        "width": 390,
+        "height": 520
+      }
+    ]
+  },
+  {
     "id": "cupa-satmarului-2026",
     "title": "Cupa Sătmarului",
     "year": 2026,
