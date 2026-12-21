@@ -52,6 +52,11 @@
     <div class="contact-copy" appScrollReveal="left">
       <h2 id="contact-title">{{ 'Contact' | t }}</h2>
       <p class="contact-lead">{{ 'Spune-ne ce pregătești. Stabilim împreună soluția perfectă.' | t }}</p>
+      <div class="quote-actions">
+        <a class="button primary" [href]="quoteMailHref">{{ 'Cere ofertă pe email' | t }}</a>
+        <a class="button secondary" [href]="quoteWhatsappHref" target="_blank" rel="noopener noreferrer">{{ 'Cere ofertă pe WhatsApp' | t }} <span class="sr-only">{{ '(tab nou)' | t }}</span></a>
+      </div>
+      <p class="quote-hint">{{ 'Se deschide un mesaj gata scris: completezi tipul evenimentului, data, locația și dacă e în interior sau în exterior.' | t }}</p>
     </div>
     <dl class="contact-details" appScrollReveal="right" [revealDelay]="100">
       <div *ngFor="let channel of contactChannels">
