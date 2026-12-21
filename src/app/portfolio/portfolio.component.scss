@@ -79,3 +79,10 @@
 @media (min-width: 768px) {
   .portfolio-page h1, .event-heading h2, .lightbox-toolbar p, .lightbox figure p { text-align: center; }
 }
+
+/* Closing call to action, so the gallery leads somewhere. */
+.gallery-cta { margin-top: 56px; padding: 40px 24px; border-radius: 8px; background: #173b3d; color: #fff; text-align: center; }
+.gallery-cta h2 { margin: 0; font-size: clamp(1.6rem, 3vw, 2.4rem); line-height: 1.2; letter-spacing: -.02em; }
+.gallery-cta p { max-width: 52ch; margin: 14px auto 0; color: #e0e8e8; line-height: 1.6; }
+.gallery-cta-button { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; margin-top: 24px; padding: 12px 26px; border-radius: 999px; color: #191715; background: #f1a934; font-weight: 750; text-decoration: none; transition: background .2s ease; }
+.gallery-cta-button:hover { background: #ffc76a; }

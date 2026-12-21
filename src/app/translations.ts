@@ -95,6 +95,8 @@ export const english: Record<string, string> = {
   'Scenă, sunet și lumini pentru concerte, festivaluri și evenimente corporate. Indoor și outdoor.': 'Stage, sound and lighting for concerts, festivals and corporate events. Indoors and outdoors.',
   'Cere ofertă': 'Request a quote',
   'Sună': 'Call',
+  'Ai un eveniment asemănător?': 'Planning a similar event?',
+  'Spune-ne ce pregătești și îți trimitem o ofertă pentru scenă, sunet și lumini.': 'Tell us what you are planning and we will send you a quote for stage, sound and lighting.',
   'Cere ofertă pe email': 'Request a quote by email',
   'Cere ofertă pe WhatsApp': 'Request a quote on WhatsApp',
   'Se deschide un mesaj gata scris: completezi tipul evenimentului, data, locația și dacă e în interior sau în exterior.': 'A ready-made message opens: just fill in the event type, date, venue and whether it is indoors or outdoors.',
