@@ -12,6 +12,8 @@ export interface PortfolioEvent {
   id: string;
   title: string;
   year: number | null;
+  // Opt-in portrait tiles for an album whose photos are all vertical.
+  portraitLayout?: boolean;
   photos: EventPhoto[];
 }
 
@@ -133,6 +135,7 @@ export const portfolioEvents: PortfolioEvent[] = [
     "id": "concert-de-craciun-timeless-christmas-journey-2026",
     "title": "Concert de Crăciun – Timeless Christmas Journey",
     "year": 2026,
+    "portraitLayout": true,
     "photos": [
       {
         "image": "assets/poze galerie/optimized/v3/0c5952ccaa2c761eeee33941.jpg",
