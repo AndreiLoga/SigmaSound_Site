@@ -12,6 +12,8 @@ export interface PortfolioEvent {
   id: string;
   title: string;
   year: number | null;
+  // Opt-in portrait tiles for an album whose photos are all vertical.
+  portraitLayout?: boolean;
   photos: EventPhoto[];
 }
 
@@ -126,6 +128,85 @@ export const portfolioEvents: PortfolioEvent[] = [
         "thumbnail": "assets/poze galerie/optimized/v3/75897dff10cdd5db97b6cef0-thumb.jpg",
         "width": 347,
         "height": 520
+      }
+    ]
+  },
+  {
+    "id": "concert-de-craciun-timeless-christmas-journey-2026",
+    "title": "Concert de Crăciun – Timeless Christmas Journey",
+    "year": 2026,
+    "portraitLayout": true,
+    "photos": [
+      {
+        "image": "assets/poze galerie/optimized/v3/0c5952ccaa2c761eeee33941.jpg",
+        "imageWidth": 1200,
+        "imageHeight": 1600,
+        "thumbnail": "assets/poze galerie/optimized/v3/0c5952ccaa2c761eeee33941-thumb.jpg",
+        "width": 390,
+        "height": 520
+      },
+      {
+        "image": "assets/poze galerie/optimized/v3/1c03c66b0fc75ea4fa0c3214.jpg",
+        "imageWidth": 1200,
+        "imageHeight": 1600,
+        "thumbnail": "assets/poze galerie/optimized/v3/1c03c66b0fc75ea4fa0c3214-thumb.jpg",
+        "width": 390,
+        "height": 520
+      },
+      {
+        "image": "assets/poze galerie/optimized/v3/825aa7cb26f599f82045d9ba.jpg",
+        "imageWidth": 1200,
+        "imageHeight": 1600,
+        "thumbnail": "assets/poze galerie/optimized/v3/825aa7cb26f599f82045d9ba-thumb.jpg",
+        "width": 390,
+        "height": 520
+      },
+      {
+        "image": "assets/poze galerie/optimized/v3/1b0ccc52640199ed7a4d43d1.jpg",
+        "imageWidth": 1200,
+        "imageHeight": 1600,
+        "thumbnail": "assets/poze galerie/optimized/v3/1b0ccc52640199ed7a4d43d1-thumb.jpg",
+        "width": 390,
+        "height": 520
+      }
+    ]
+  },
+  {
+    "id": "spectacol-de-ziua-nationala-2026",
+    "title": "Spectacol de Ziua Națională",
+    "year": 2026,
+    "photos": [
+      {
+        "image": "assets/poze galerie/optimized/v3/80089d6dff140339cb0aacbe.jpg",
+        "imageWidth": 1600,
+        "imageHeight": 1067,
+        "thumbnail": "assets/poze galerie/optimized/v3/80089d6dff140339cb0aacbe-thumb.jpg",
+        "width": 520,
+        "height": 347
+      },
+      {
+        "image": "assets/poze galerie/optimized/v3/c42e117c92e59b1339e10793.jpg",
+        "imageWidth": 1600,
+        "imageHeight": 1200,
+        "thumbnail": "assets/poze galerie/optimized/v3/c42e117c92e59b1339e10793-thumb.jpg",
+        "width": 520,
+        "height": 390
+      },
+      {
+        "image": "assets/poze galerie/optimized/v3/f165d2e8bd0e9da98e04b11b.jpg",
+        "imageWidth": 1599,
+        "imageHeight": 1200,
+        "thumbnail": "assets/poze galerie/optimized/v3/f165d2e8bd0e9da98e04b11b-thumb.jpg",
+        "width": 520,
+        "height": 390
+      },
+      {
+        "image": "assets/poze galerie/optimized/v3/fab6ed76afc5a4cbccbb869e.jpg",
+        "imageWidth": 1600,
+        "imageHeight": 1199,
+        "thumbnail": "assets/poze galerie/optimized/v3/fab6ed76afc5a4cbccbb869e-thumb.jpg",
+        "width": 520,
+        "height": 390
       }
     ]
   },

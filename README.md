@@ -31,7 +31,7 @@ Publicați numai conținutul `dist/sigma-sound-site/browser/`. Nu publicați ră
 
 ## Fotografii publicate
 
-Galeria reflectă 76 fotografii în 21 albume, după eliminarea surselor șterse de utilizator. Originalele se păstrează pentru lucru local; nu sunt publicate.
+Galeria reflectă 84 fotografii în 23 albume, după eliminarea surselor șterse de utilizator. Originalele se păstrează pentru lucru local; nu sunt publicate.
 
 Configurația de assets include numai JPEG-urile optimizate din `poze galerie/optimized/v3` (cu excluderi explicite pentru copiile retrase), cele două fotografii hero din `poze galerie/web` și brandingul din `poze galerie/poze icon`. Nu se copiază integral folderele cu originale. La modificarea fotografiilor trebuie sincronizate datele galeriei și lista de excluderi; o imagine retrasă nu trebuie să rămână accesibilă ca asset public. Copiile publice verificate nu au EXIF/GPS.
 

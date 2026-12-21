@@ -1,7 +1,7 @@
 <main class="portfolio-page scroll-reveal-page" id="main-content" tabindex="-1">
   <h1 appScrollReveal="up">{{ 'Galerie' | t }}</h1>
     <div class="event-list">
-      <section class="event-gallery" *ngFor="let event of events; let eventIndex = index" [id]="event.id" [attr.aria-labelledby]="event.id + '-title'">
+      <section class="event-gallery" [class.portrait-album]="event.portraitLayout" *ngFor="let event of events; let eventIndex = index" [id]="event.id" [attr.aria-labelledby]="event.id + '-title'">
         <header class="event-heading" appScrollReveal="left">
           <div>
             <h2 [id]="event.id + '-title'" lang="ro">{{ event.title }} <span>{{ event.year || '' }}</span></h2>

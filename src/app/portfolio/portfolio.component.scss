@@ -13,6 +13,10 @@
 .photo-button img.uncropped { object-fit: contain; }
 .photo-button:hover img { opacity: .85; }
 .desktop-gallery { display: none; }
+.portrait-album .photo-button img { aspect-ratio: 3 / 4; }
+.portrait-album .featured-photo { width: min(100%, 420px); margin: 0 auto; }
+.portrait-album .featured-photo img { aspect-ratio: 3 / 4; object-fit: cover; }
+.portrait-album .event-thumbnail { flex-basis: 58px; height: 78px; }
 .event-feature { margin: 0; }
 .featured-photo { display: block; width: 100%; padding: 0; overflow: hidden; border: 0; border-radius: 6px; background: #173b3d; cursor: zoom-in; }
 .featured-photo img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: contain; }
@@ -41,6 +45,7 @@
   .desktop-gallery { display: grid; }
   .event-gallery { margin-bottom: 56px; }
   .photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .portrait-album .photo-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 @media (min-width: 1100px) {
   .event-gallery { scroll-margin-top: 110px; }
