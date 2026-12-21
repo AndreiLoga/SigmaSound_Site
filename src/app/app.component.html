@@ -11,14 +11,26 @@
   <nav id="primary-nav" [class.is-open]="menuOpen" [attr.aria-label]="'Navigare principală' | t">
     <a routerLink="/" fragment="servicii" (click)="closeMenu()">{{ 'Servicii' | t }}</a>
     <a routerLink="/galerie" routerLinkActive="active" ariaCurrentWhenActive="page" (click)="closeMenu()">{{ 'Galerie' | t }}</a>
-    <a routerLink="/" fragment="contact" (click)="closeMenu()">{{ 'Contact' | t }}</a>
+    <a class="nav-cta" routerLink="/" fragment="contact" (click)="closeMenu()">{{ 'Cere ofertă' | t }}</a>
   </nav>
 </header>
 
 <router-outlet></router-outlet>
 
+<div class="quick-contact" [class.is-visible]="quickContactVisible && !menuOpen" [attr.aria-hidden]="!(quickContactVisible && !menuOpen)" [attr.inert]="quickContactVisible && !menuOpen ? null : ''">
+  <a class="quick-call" [href]="primaryPhone.href">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 16.5v3a1.5 1.5 0 0 1-1.6 1.5A17.8 17.8 0 0 1 3 4.6 1.5 1.5 0 0 1 4.5 3h3a1.5 1.5 0 0 1 1.5 1.3c.1.9.3 1.8.6 2.6a1.5 1.5 0 0 1-.3 1.6L8 9.8a14 14 0 0 0 6.2 6.2l1.3-1.3a1.5 1.5 0 0 1 1.6-.3c.8.3 1.7.5 2.6.6a1.5 1.5 0 0 1 1.3 1.5Z"/></svg>
+    {{ 'Sună' | t }}
+  </a>
+  <a class="quick-whatsapp" [href]="'https://wa.me/' + whatsappNumber" target="_blank" rel="noopener noreferrer">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.5L3 20.5l1.4-4.7a8.5 8.5 0 1 1 16.1-4.2Z"/></svg>
+    WhatsApp <span class="sr-only">{{ '(tab nou)' | t }}</span>
+  </a>
+</div>
+
 <footer>
   <div class="footer-brand"><span>Sigma Sound</span><span>{{ 'Scenă · Sunet · Lumini' | t }}</span></div>
+  <p class="footer-phones"><span>{{ 'Telefon' | t }}:</span> <a *ngFor="let phone of phones" [href]="phone.href">{{ phone.value }}</a></p>
   <nav class="footer-links" [attr.aria-label]="'Informații legale' | t">
     <a routerLink="/confidentialitate">{{ 'Confidențialitate' | t }}</a>
     <a routerLink="/cookies">{{ 'Cookies și stocare' | t }}</a>

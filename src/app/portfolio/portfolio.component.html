@@ -35,6 +35,11 @@
         </div>
       </section>
     </div>
+  <section class="gallery-cta" aria-labelledby="gallery-cta-title" appScrollReveal="up">
+    <h2 id="gallery-cta-title">{{ 'Ai un eveniment asemănător?' | t }}</h2>
+    <p>{{ 'Spune-ne ce pregătești și îți trimitem o ofertă pentru scenă, sunet și lumini.' | t }}</p>
+    <a class="gallery-cta-button" routerLink="/" fragment="contact">{{ 'Cere ofertă' | t }}</a>
+  </section>
   <dialog #lightbox class="lightbox" aria-labelledby="photo-caption" aria-describedby="gallery-help" (close)="onClose()" (keydown)="onLightboxKey($event)">
     <ng-container *ngIf="selectedEvent as event">
       <div class="lightbox-toolbar">

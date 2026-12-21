@@ -2,8 +2,8 @@ import { CommonModule } from '@angular/common';
 import { AfterViewInit, Component, ElementRef, OnDestroy, OnInit, inject } from '@angular/core';
 import { ScrollRevealDirective } from '../scroll-reveal.directive';
 import { RouterLink } from '@angular/router';
-import { TranslatePipe } from '../locale.service';
-import { contactChannels, heroImages, services } from '../site-data';
+import { LocaleService, TranslatePipe } from '../locale.service';
+import { contactChannels, heroImages, quoteEmail, services, whatsappNumber } from '../site-data';
 import { portfolioEvents } from '../portfolio/portfolio-data';
 
 @Component({
@@ -15,9 +15,16 @@ import { portfolioEvents } from '../portfolio/portfolio-data';
 })
 export class HomeComponent implements OnInit, AfterViewInit, OnDestroy {
   private readonly host = inject<ElementRef<HTMLElement>>(ElementRef);
+  private readonly locale = inject(LocaleService);
   readonly heroImages = heroImages;
   readonly services = services;
   readonly contactChannels = contactChannels;
+  readonly processSteps = [
+    { title: 'Ne trimiți detaliile', text: 'Tipul evenimentului, data, locația și dacă se desfășoară în interior sau în exterior.' },
+    { title: 'Propunem soluția tehnică', text: 'Stabilim configurația de scenă, sunet și lumini potrivită locației și îți trimitem oferta.' },
+    { title: 'Montaj și probe', text: 'Montăm echipamentele și facem probele de sunet și lumini înainte de începerea evenimentului.' },
+    { title: 'Operare și demontaj', text: 'Echipa tehnică operează sunetul și luminile pe toată durata evenimentului, apoi demontăm totul.' }
+  ];
   readonly portfolioPreview = ['ziua-orasului-satu-mare-2026', 'ziua-orasului-ardud-2026', 'open-air-symphony-2026'].map((id, index) => {
     const event = portfolioEvents.find(item => item.id === id)!;
     const photo = event.photos[id === 'ziua-orasului-ardud-2026' ? 0 : 4];
@@ -82,6 +89,21 @@ export class HomeComponent implements OnInit, AfterViewInit, OnDestroy {
     this.setHeroFocus(destination instanceof Node && (event.currentTarget as HTMLElement).contains(destination));
   }
 
+
+  // Pre-filled quote request, so the visitor only fills in the blanks.
+  private quoteMessage(): string {
+    const t = (value: string) => this.locale.t(value);
+    return [t('Bună ziua, aș dori o ofertă pentru:'), '', `${t('Tip eveniment')}: `, `${t('Data')}: `, `${t('Locația')}: `, `${t('Interior / exterior')}: `].join('\n');
+  }
+
+  get quoteMailHref(): string {
+    const subject = this.locale.t('Cerere ofertă Sigma Sound');
+    return `mailto:${quoteEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(this.quoteMessage())}`;
+  }
+
+  get quoteWhatsappHref(): string {
+    return `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(this.quoteMessage())}`;
+  }
 
   trackByTitle(_: number, item: { title: string }): string { return item.title; }
 

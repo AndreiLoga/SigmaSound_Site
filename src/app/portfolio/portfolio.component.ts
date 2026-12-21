@@ -3,11 +3,12 @@ import { CommonModule } from '@angular/common';
 import { ChangeDetectorRef, Component, ElementRef, OnDestroy, ViewChild, inject } from '@angular/core';
 import { LocaleService, TranslatePipe } from '../locale.service';
 import { EventPhoto, PortfolioEvent, portfolioEvents } from './portfolio-data';
+import { RouterLink } from '@angular/router';
 
 @Component({
   selector: 'app-portfolio',
   standalone: true,
-  imports: [CommonModule, TranslatePipe, ScrollRevealDirective],
+  imports: [CommonModule, RouterLink, TranslatePipe, ScrollRevealDirective],
   templateUrl: './portfolio.component.html',
   styleUrl: './portfolio.component.scss'
 })
