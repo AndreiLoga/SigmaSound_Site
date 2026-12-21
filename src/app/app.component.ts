@@ -48,10 +48,13 @@ export class AppComponent {
     if (this.menuOpen && event.target instanceof Node && !this.document.querySelector('.site-header')?.contains(event.target)) this.closeMenu();
   }
 
-  // The mobile call/WhatsApp bar appears once the visitor has scrolled past the first screen.
+  // The mobile call/WhatsApp bar appears once the visitor has scrolled past the first screen,
+  // and steps aside while the contact section itself is on screen.
   @HostListener('window:scroll')
   onScroll(): void {
-    const visible = window.scrollY > window.innerHeight * 0.6;
+    const contact = this.document.getElementById('contact')?.getBoundingClientRect();
+    const contactOnScreen = !!contact && contact.top < window.innerHeight && contact.bottom > 0;
+    const visible = window.scrollY > window.innerHeight * 0.6 && !contactOnScreen;
     if (visible !== this.quickContactVisible) this.quickContactVisible = visible;
   }
 
