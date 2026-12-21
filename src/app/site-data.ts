@@ -165,3 +165,8 @@ export const contactChannels: ContactChannel[] = [
     { value: 'vaviloga76@gmail.com', href: 'mailto:vaviloga76@gmail.com' }
   ] }
 ];
+
+// Quick contact used by the mobile action bar, the footer and the quote buttons.
+export const primaryPhone = { value: '0744 125 740', href: 'tel:+40744125740' };
+export const whatsappNumber = '40744845891';
+export const quoteEmail = 'vaviloga76@gmail.com';

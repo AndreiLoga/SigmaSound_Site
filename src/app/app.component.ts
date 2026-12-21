@@ -3,6 +3,7 @@ import { Component, ElementRef, HostListener, ViewChild, inject } from '@angular
 import { DOCUMENT, ViewportScroller } from '@angular/common';
 import { LocaleService, TranslatePipe } from './locale.service';
 import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
+import { primaryPhone, whatsappNumber } from './site-data';
 
 @Component({
   selector: 'app-root',
@@ -14,6 +15,9 @@ import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
 export class AppComponent {
   @ViewChild('menuToggle') private menuToggle?: ElementRef<HTMLButtonElement>;
   menuOpen = false;
+  quickContactVisible = false;
+  readonly primaryPhone = primaryPhone;
+  readonly whatsappNumber = whatsappNumber;
   readonly locale = inject(LocaleService);
   private readonly document = inject(DOCUMENT);
   private readonly scroller = inject(ViewportScroller);
@@ -42,6 +46,13 @@ export class AppComponent {
   @HostListener('document:click', ['$event'])
   onOutsideClick(event: MouseEvent): void {
     if (this.menuOpen && event.target instanceof Node && !this.document.querySelector('.site-header')?.contains(event.target)) this.closeMenu();
+  }
+
+  // The mobile call/WhatsApp bar appears once the visitor has scrolled past the first screen.
+  @HostListener('window:scroll')
+  onScroll(): void {
+    const visible = window.scrollY > window.innerHeight * 0.6;
+    if (visible !== this.quickContactVisible) this.quickContactVisible = visible;
   }
 
   @HostListener('window:resize')
