@@ -2,7 +2,7 @@
   <section class="hero" aria-labelledby="home-title" (focusin)="setHeroFocus(true)" (focusout)="onHeroFocusOut($event)">
     <div class="hero-copy">
       <p class="hero-location">Sigma Sound · Satu Mare</p>
-      <h1 id="home-title"><span lang="en">Better than<br>The Best</span></h1>
+      <h1 id="home-title"><span class="sr-only">{{ 'Sigma Sound, închiriere scenă, sonorizare și lumini în Satu Mare' | t }}: </span><span lang="en">Better than<br>The Best</span></h1>
       <p class="hero-lead">{{ 'Scenă, sonorizare și lumini pentru concerte, festivaluri și evenimente corporate. Soluția tehnică se adaptează locației și programului tău.' | t }}</p>
       <div class="hero-actions" (mouseenter)="setHeroHover(true)" (mouseleave)="setHeroHover(false)">
         <a class="button primary" href="#contact">{{ 'Cere ofertă' | t }}</a>
@@ -21,7 +21,7 @@
     </div>
     <div class="service-list">
       <article class="service-card" *ngFor="let item of services; let index = index; trackBy: trackByTitle" [class.service-lighting]="item.title === 'Lumini'" [class.service-audio]="item.title === 'Sunet'">
-        <div class="service-photo" [appScrollReveal]="index % 2 === 0 ? 'left' : 'right'"><img [src]="item.image" [attr.srcset]="item.imageSrcset || null" [attr.sizes]="item.imageSizes || null" [alt]="('Scenă și producție tehnică' | t) + ': ' + (item.imageAlt | t)" [width]="item.width" [height]="item.height" loading="lazy" decoding="async"></div>
+        <div class="service-photo" [appScrollReveal]="index % 2 === 0 ? 'left' : 'right'"><img [src]="item.image" [attr.srcset]="item.imageSrcset || null" [attr.sizes]="item.imageSizes || null" [alt]="item.imageAlt | t" [width]="item.width" [height]="item.height" loading="lazy" decoding="async"></div>
         <div class="service-content" [appScrollReveal]="index % 2 === 0 ? 'right' : 'left'" [revealDelay]="80">
           <h3>{{ item.title | t }}</h3>
           <p>{{ item.lead | t }}</p>
