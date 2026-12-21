@@ -55,14 +55,3 @@ footer { display: flex; align-items: center; justify-content: space-between; fle
   .footer-phones { justify-content: center; }
 }
 
-/* Mobile quick contact bar: call and WhatsApp, always one thumb away. */
-.quick-contact { display: none; }
-@media (max-width: 767px) {
-  .quick-contact { position: fixed; right: 8px; bottom: max(8px, env(safe-area-inset-bottom)); left: 8px; z-index: 19; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 8px; border: 1px solid rgba(255,255,255,.18); border-radius: 12px; background: rgba(23,59,61,.97); box-shadow: 0 -8px 30px rgba(0,0,0,.18); opacity: 0; pointer-events: none; transform: translateY(calc(100% + 16px)); transition: transform .25s ease, opacity .25s ease; }
-  .quick-contact.is-visible { opacity: 1; pointer-events: auto; transform: none; }
-  .quick-contact a { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; border-radius: 8px; font-weight: 800; text-decoration: none; }
-  .quick-call { color: #191715; background: #f1a934; }
-  .quick-whatsapp { border: 1px solid #829b9b; color: #fff; }
-  .quick-contact svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-  footer { padding-bottom: 88px; }
-}
