@@ -94,7 +94,6 @@ export const english: Record<string, string> = {
   'Producție tehnică de evenimente · Satu Mare': 'Event production · Satu Mare',
   'Scenă, sunet și lumini pentru concerte, festivaluri și evenimente corporate. Indoor și outdoor.': 'Stage, sound and lighting for concerts, festivals and corporate events. Indoors and outdoors.',
   'Cere ofertă': 'Request a quote',
-  'Sună': 'Call',
   'Cum lucrăm': 'How we work',
   'De la prima discuție până la ultimul cablu strâns, aceeași echipă se ocupă de evenimentul tău.': 'From the first conversation to the last cable packed away, the same team looks after your event.',
   'Ne trimiți detaliile': 'You send us the details',

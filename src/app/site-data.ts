@@ -166,7 +166,6 @@ export const contactChannels: ContactChannel[] = [
   ] }
 ];
 
-// Quick contact used by the mobile action bar, the footer and the quote buttons.
-export const primaryPhone = { value: '0744 125 740', href: 'tel:+40744125740' };
+// Used by the pre-filled quote buttons in the contact section.
 export const whatsappNumber = '40744845891';
 export const quoteEmail = 'vaviloga76@gmail.com';
