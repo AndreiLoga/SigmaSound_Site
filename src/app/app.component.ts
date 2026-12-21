@@ -1,14 +1,14 @@
 import { clearLegacyAnalyticsCookies } from './legacy-privacy';
 import { Component, ElementRef, HostListener, ViewChild, inject } from '@angular/core';
-import { DOCUMENT, ViewportScroller } from '@angular/common';
+import { DOCUMENT, NgFor, ViewportScroller } from '@angular/common';
 import { LocaleService, TranslatePipe } from './locale.service';
 import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
-import { primaryPhone, whatsappNumber } from './site-data';
+import { contactChannels, primaryPhone, whatsappNumber } from './site-data';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [RouterLink, RouterLinkActive, RouterOutlet, TranslatePipe],
+  imports: [NgFor, RouterLink, RouterLinkActive, RouterOutlet, TranslatePipe],
   templateUrl: './app.component.html',
   styleUrl: './app.component.scss'
 })
@@ -18,6 +18,7 @@ export class AppComponent {
   quickContactVisible = false;
   readonly primaryPhone = primaryPhone;
   readonly whatsappNumber = whatsappNumber;
+  readonly phones = contactChannels.find(channel => channel.label === 'Telefon')?.links ?? [];
   readonly locale = inject(LocaleService);
   private readonly document = inject(DOCUMENT);
   private readonly scroller = inject(ViewportScroller);

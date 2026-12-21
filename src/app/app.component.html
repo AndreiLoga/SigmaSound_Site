@@ -30,6 +30,7 @@
 
 <footer>
   <div class="footer-brand"><span>Sigma Sound</span><span>{{ 'Scenă · Sunet · Lumini' | t }}</span></div>
+  <p class="footer-phones"><span>{{ 'Telefon' | t }}:</span> <a *ngFor="let phone of phones" [href]="phone.href">{{ phone.value }}</a></p>
   <nav class="footer-links" [attr.aria-label]="'Informații legale' | t">
     <a routerLink="/confidentialitate">{{ 'Confidențialitate' | t }}</a>
     <a routerLink="/cookies">{{ 'Cookies și stocare' | t }}</a>
