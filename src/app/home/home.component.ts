@@ -19,6 +19,12 @@ export class HomeComponent implements OnInit, AfterViewInit, OnDestroy {
   readonly heroImages = heroImages;
   readonly services = services;
   readonly contactChannels = contactChannels;
+  readonly processSteps = [
+    { title: 'Ne trimiți detaliile', text: 'Tipul evenimentului, data, locația și dacă se desfășoară în interior sau în exterior.' },
+    { title: 'Propunem soluția tehnică', text: 'Stabilim configurația de scenă, sunet și lumini potrivită locației și îți trimitem oferta.' },
+    { title: 'Montaj și probe', text: 'Montăm echipamentele și facem probele de sunet și lumini înainte de începerea evenimentului.' },
+    { title: 'Operare și demontaj', text: 'Echipa tehnică operează sunetul și luminile pe toată durata evenimentului, apoi demontăm totul.' }
+  ];
   readonly portfolioPreview = ['ziua-orasului-satu-mare-2026', 'ziua-orasului-ardud-2026', 'open-air-symphony-2026'].map((id, index) => {
     const event = portfolioEvents.find(item => item.id === id)!;
     const photo = event.photos[id === 'ziua-orasului-ardud-2026' ? 0 : 4];
